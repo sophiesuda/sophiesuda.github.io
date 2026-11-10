@@ -39,7 +39,7 @@ permalink: /teaching/
 </p>
 
 <p>
-<strong>R Workshop</strong> (Weekend Seminar; 2021, 2022)
+<strong>R Workshop</strong> (Weekend Seminar together with Martin Rachuj; 2021, 2022)
 </p>
 
 <p>
