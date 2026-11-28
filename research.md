@@ -5,7 +5,8 @@ permalink: /research/
 ---
 
 ## Publications
-
+- Wurthmann, Constantin and Sophie Suda (*forthcoming*). Lacking representation and exclusive single-party government preferences. *Government and Opposition*.
+  
 - Andorff-Woller, Max, Lisa Klagges, Marcel Lewandowsky and Sophie Suda (2026). Friendly foes or enemies within? Assessing the (in)stability of coalition governments with populists in Europe. *Parliamentary Affairs*, 79(2): 380–413.
   [Link](https://doi.org/10.1093/pa/gsaf018)
 
